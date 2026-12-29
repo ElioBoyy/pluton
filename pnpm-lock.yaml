@@ -239,13 +239,13 @@ importers:
         version: 1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@trpc/client':
         specifier: ^11.24.0
-        version: 11.28.0(@trpc/server@11.28.0(typescript@7.1.0-beta))(typescript@7.1.0-beta)
+        version: 11.28.0(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(typescript@7.1.0-beta)
       '@trpc/server':
         specifier: ^11.24.0
         version: 11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta)
       '@trpc/tanstack-react-query':
         specifier: ^11.24.0
-        version: 11.28.0(@tanstack/react-query@5.107.1(@types/react@19.3.0)(react@19.3.1))(@trpc/client@11.28.0(@trpc/server@11.28.0(typescript@7.1.0-beta))(typescript@7.1.0-beta))(@trpc/server@11.28.0(typescript@7.1.0-beta))(react@19.3.1)(typescript@7.1.0-beta)
+        version: 11.28.0(@tanstack/react-query@5.107.1(@types/react@19.3.0)(react@19.3.1))(@trpc/client@11.28.0(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(typescript@7.1.0-beta))(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(react@19.3.1)(typescript@7.1.0-beta)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -3086,8 +3086,8 @@ packages:
   selderee@0.12.0:
     resolution: {integrity: sha512-b1YMh3+DHZp59DLna3qVwQ5iOla/nrI6mLBNW02XxU77M3046Df6VLkoaJyFz20VsGIG5kkp+FK0kg4K4HnUFw==}
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -4379,7 +4379,7 @@ snapshots:
 
   '@tanstack/store@0.11.2': {}
 
-  '@trpc/client@11.28.0(@trpc/server@11.28.0(typescript@7.1.0-beta))(typescript@7.1.0-beta)':
+  '@trpc/client@11.28.0(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(typescript@7.1.0-beta)':
     dependencies:
       '@trpc/server': 11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta)
       typescript: 7.1.0-beta
@@ -4390,10 +4390,10 @@ snapshots:
     optionalDependencies:
       '@types/ws': 8.18.2
 
-  '@trpc/tanstack-react-query@11.28.0(@tanstack/react-query@5.107.1(@types/react@19.3.0)(react@19.3.1))(@trpc/client@11.28.0(@trpc/server@11.28.0(typescript@7.1.0-beta))(typescript@7.1.0-beta))(@trpc/server@11.28.0(typescript@7.1.0-beta))(react@19.3.1)(typescript@7.1.0-beta)':
+  '@trpc/tanstack-react-query@11.28.0(@tanstack/react-query@5.107.1(@types/react@19.3.0)(react@19.3.1))(@trpc/client@11.28.0(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(typescript@7.1.0-beta))(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(react@19.3.1)(typescript@7.1.0-beta)':
     dependencies:
       '@tanstack/react-query': 5.107.1(@types/react@19.3.0)(react@19.3.1)
-      '@trpc/client': 11.28.0(@trpc/server@11.28.0(typescript@7.1.0-beta))(typescript@7.1.0-beta)
+      '@trpc/client': 11.28.0(@trpc/server@11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta))(typescript@7.1.0-beta)
       '@trpc/server': 11.28.0(@types/ws@8.18.2)(typescript@7.1.0-beta)
       react: 19.3.1
       typescript: 7.1.0-beta
@@ -4476,7 +4476,7 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.6
 
   '@typescript/typescript-aix-ppc64@7.1.0-beta':
     optional: true
@@ -5177,7 +5177,7 @@ snapshots:
     dependencies:
       globalthis: 1.0.4
       matcher: 4.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       serialize-error: 8.1.0
 
   globalthis@1.0.4:
@@ -5818,7 +5818,7 @@ snapshots:
     dependencies:
       parseley: 0.13.1
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   send@1.2.1:
     dependencies:
@@ -5861,7 +5861,7 @@ snapshots:
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       '@img/sharp-darwin-arm64': 0.35.5
       '@img/sharp-darwin-x64': 0.35.5
